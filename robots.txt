@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.evercleancontractservices.com.au/sitemap.xml
